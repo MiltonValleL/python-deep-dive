@@ -1,8 +1,8 @@
-[← Repaso](../README.md) · [Método](../../../docs/METODOLOGIA.md)
+[← Repaso](../README.md)
 
 # 01 · Sentencias y cadenas multilínea
 
-**P1 · S02 · Clase 7** · ¿Por qué dos líneas del editor pueden terminar como una sola línea del informe?
+**En revisión** · P1 · S02 · Clase 7** · ¿Por qué dos líneas del editor pueden terminar como una sola línea del informe?
 
 Antes de empezar, necesitas reconocer cadenas, listas y llamadas a funciones. Los ejemplos de funciones se pueden volver a estudiar después de la clase 10.
 
@@ -15,4 +15,6 @@ Antes de empezar, necesitas reconocer cadenas, listas y llamadas a funciones. Lo
 
 **Criterio de salida** · Cambia la unidad y el número de lecturas. Reconstruye el informe desde una celda vacía y explica cómo evitaste una línea en blanco final.
 
-[Registrar intento](../../../docs/PROGRESO.md) · [Preparar una demostración](../../../docs/TUTORIAL.md)
+**Para practicar** · Explica por qué una lectura de cero debe aparecer en el informe. Comprueba tu explicación con un ejemplo nuevo.
+
+[Original de Fred Baptiste](https://github.com/fbaptiste/python-deepdive/blob/6227c772705314a0c7db975a620f4416fe6d967f/Part%201/Section%2002%20-%20A%20Quick%20Refresher/01%20-%20Multi-Line%20Statements%20and%20Strings.ipynb) · [GPL v3](../../../LICENSE)

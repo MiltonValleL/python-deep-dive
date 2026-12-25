@@ -1,6 +1,8 @@
-[← Part 1](../README.md) · [Serie](../../README.md)
+[← Parte 1](../README.md) · [Serie](../../README.md)
 
-# Section 02 · A Quick Refresher – Basics Review
+# Sección 02 · Repaso de fundamentos
+
+**En desarrollo** · A Quick Refresher – Basics Review
 
 **Clases 5–14 · 2 h 24 min de video según Udemy · 7 notebooks fuente**
 

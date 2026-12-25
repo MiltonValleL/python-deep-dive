@@ -2,49 +2,45 @@
 
 ![Python Deep Dive — Milton Valle Lora](assets/python-deep-dive.png)
 
-**[Milton Valle Lora](https://github.com/MiltonValleL)** · Python 3 · Jupyter · Spanish-language labs · [GPL v3](LICENSE)
+**[Milton Valle Lora](https://github.com/MiltonValleL)** · Python 3 · Jupyter · [GPL v3](LICENSE)
 
-How does a small change in Python syntax affect the data a program produces? This repository explores that question through experiments, independent exercises and applications in data science and machine learning engineering.
+**En desarrollo** · [Empezar por el repaso](01-functional-programming/02-a-quick-refresher/README.md) · [Abrir el primer laboratorio](01-functional-programming/02-a-quick-refresher/01-multi-line-statements-and-strings/README.md)
 
-**[Start with the basics review](01-functional-programming/02-a-quick-refresher/README.md)** · [First lab](01-functional-programming/02-a-quick-refresher/01-multi-line-statements-and-strings/README.md) · [Método de estudio](docs/METODOLOGIA.md)
+¿Por qué dos líneas de código pueden producir una sola línea de texto? El primer laboratorio explora esa pregunta con un informe de voltajes simulados. El reto consiste en conservar las lecturas de cero y evitar una línea vacía al final.
 
-## Course map
+## Recorrido por la serie
 
-| Part | Guiding question | Available here |
+| Parte | Pregunta central | Estado |
 |---|---|---|
-| [01 · Functional Programming](01-functional-programming/README.md) | Can a function format measurements without changing its input? | Review guide and first four notebooks |
-| [02 · Iterators & Generators](02-iterators-and-generators/README.md) | How can a file be processed one record at a time? | Study plan |
-| [03 · Dictionaries, Sets & JSON](03-dictionaries-sets-and-json/README.md) | How can we identify duplicate events and preserve their structure in JSON? | Study plan |
-| [04 · Object-Oriented Programming](04-object-oriented-programming/README.md) | What behavior belongs to a measurement object? | Study plan |
+| [01 · Programación funcional](01-functional-programming/README.md) | ¿Cómo generar un informe sin cambiar los datos de entrada? | En desarrollo |
+| [02 · Iteradores y generadores](02-iterators-and-generators/README.md) | ¿Cómo leer un archivo registro por registro? | Planificada |
+| [03 · Diccionarios, conjuntos y JSON](03-dictionaries-sets-and-json/README.md) | ¿Cómo detectar eventos duplicados y exportarlos a JSON? | Planificada |
+| [04 · Programación orientada a objetos](04-object-oriented-programming/README.md) | ¿Qué comportamiento debe tener un objeto que representa una medición? | Planificada |
 
-## First experiment
+Los README en español identifican contenidos pendientes o en revisión. Las secciones validadas pasan al inglés. Los cuadernos de aprendizaje permanecen en español.
 
-A line break in a Python expression can disappear. The same line break inside a string can become part of a report. [Predict the difference](01-functional-programming/02-a-quick-refresher/01-multi-line-statements-and-strings/02-multi-line-extended.ipynb) and [test a voltage report](01-functional-programming/02-a-quick-refresher/01-multi-line-statements-and-strings/04-multi-line-applications.ipynb) with simulated measurements.
+## Cómo trabajar con el primer laboratorio
 
-| Notebook | Task |
+| Cuaderno | Actividad |
 |---|---|
-| [01 · Español](01-functional-programming/02-a-quick-refresher/01-multi-line-statements-and-strings/01-multi-line-es.ipynb) | Follow the adapted examples and compare them with the linked source. |
-| [02 · Extended](01-functional-programming/02-a-quick-refresher/01-multi-line-statements-and-strings/02-multi-line-extended.ipynb) | Predict the output, run the experiment and explain what changed. |
-| [03 · Practice](01-functional-programming/02-a-quick-refresher/01-multi-line-statements-and-strings/03-multi-line-practice.ipynb) | Solve the exercises before opening the suggested answers. |
-| [04 · Applications](01-functional-programming/02-a-quick-refresher/01-multi-line-statements-and-strings/04-multi-line-applications.ipynb) | Write a report, check edge cases and explain a design decision. |
+| [01 · Traducción](01-functional-programming/02-a-quick-refresher/01-multi-line-statements-and-strings/01-multi-line-es.ipynb) | Predice el resultado de un ejemplo antes de ejecutarlo. |
+| [02 · Profundización](01-functional-programming/02-a-quick-refresher/01-multi-line-statements-and-strings/02-multi-line-extended.ipynb) | Usa `repr` para distinguir un salto de línea de un cambio de formato en el editor. |
+| [03 · Práctica](01-functional-programming/02-a-quick-refresher/01-multi-line-statements-and-strings/03-multi-line-practice.ipynb) | Resuelve tres retos antes de abrir las soluciones. |
+| [04 · Aplicación](01-functional-programming/02-a-quick-refresher/01-multi-line-statements-and-strings/04-multi-line-applications.ipynb) | Genera el informe y verifica el resultado con una entrada vacía. |
 
-## Run locally
+## Ejecución local
 
-Clone [this repository](https://github.com/MiltonValleL/python-deep-dive) and open the project folder. With a Python 3 environment selected, open any notebook in VS Code with Jupyter support. Alternatively, from the project root run the following commands.
+Clona [el repositorio](https://github.com/MiltonValleL/python-deep-dive) y abre la carpeta del proyecto. Selecciona un entorno de Python 3 en VS Code con la extensión Jupyter o ejecuta estos comandos desde la raíz para abrir JupyterLab.
 
 ```bash
 python -m pip install -r requirements.txt
 python -m jupyter lab
 ```
 
-Select the Python kernel and run cells from the top. The first four notebooks use the standard library and simulated data. Each runs independently.
+Elige el kernel del entorno y ejecuta las celdas en orden. Cada cuaderno funciona de forma independiente y utiliza datos simulados.
 
-## From practice to teaching
+## Fuentes y licencia
 
-For **Data Science by Doing**, each candidate tutorial starts with a question, a live experiment and a test viewers can reproduce. [First tutorial outline](docs/TUTORIAL.md) · [Progress log](docs/PROGRESO.md)
+Este proyecto independiente sigue la [serie de Fred Baptiste](https://github.com/fbaptiste/python-deepdive). El primer cuaderno adapta [el original de la clase 7](https://github.com/fbaptiste/python-deepdive/blob/6227c772705314a0c7db975a620f4416fe6d967f/Part%201/Section%2002%20-%20A%20Quick%20Refresher/01%20-%20Multi-Line%20Statements%20and%20Strings.ipynb) y detalla los cambios realizados. Los otros tres contienen ejemplos propios. Consulta las [fuentes de las siete lecciones con cuaderno](01-functional-programming/02-a-quick-refresher/README.md) y la [licencia GPL v3](LICENSE).
 
-## Sources and license
-
-This independent study project follows [Dr. Fred Baptiste’s Python 3 Deep Dive series](https://github.com/fbaptiste/python-deepdive). The Spanish adaptation credits its source and records its changes. The other three pilot notebooks use new examples. [Source inventory](docs/FUENTES.md) · [GNU GPL v3](LICENSE).
-
-Course videos and paid lecture materials are excluded. This project is independent of Udemy and the instructor.
+El proyecto es independiente de Udemy y del instructor. No incluye los videos del curso.
