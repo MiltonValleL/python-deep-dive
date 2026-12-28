@@ -1,20 +1,21 @@
 [← Repaso de fundamentos](../README.md) · [Parte 1](../../README.md) · [Índice general](../../../README.md)
 
-# 08 · Nombres de variables
+# 01a · Nombres de variables
 
 *Variable Names*
 
-**Parte 1 · Sección 02 · Clase 8**  
+**Parte 1 · Sección 02 · Clase 8**
 **Estado:** Lección concluida · Desarrollo teórico y práctica disponibles en español
 
-**Curso:** Python 3: Deep Dive — Part 1 (Functional)  
-**Instructor:** Dr. Fred Baptiste  
+**Curso:** Python 3: Deep Dive — Part 1 (Functional)
+**Instructor:** Dr. Fred Baptiste
 **Proyecto de estudio:** Milton Valle Lora · Data Science by Doing
 
 [Material original de la sección](https://github.com/fbaptiste/python-deepdive/tree/6227c772705314a0c7db975a620f4416fe6d967f/Part%201/Section%2002%20-%20A%20Quick%20Refresher) · [PEP 8 — Guía de estilo de Python](https://peps.python.org/pep-0008/#naming-conventions)
 
-> Esta clase no dispone de un Jupyter Notebook original. Por ello, el presente documento constituye la lección completa en español: desarrolla los conceptos del video, aporta ejemplos de código y reúne una breve práctica con soluciones. La numeración del título corresponde a la clase del curso, no a un cuaderno original.
+> Esta clase no dispone de un Jupyter Notebook original. Por ello, el presente documento constituye la lección completa en español: desarrolla los conceptos del video, aporta ejemplos de código y reúne una breve práctica con soluciones.
 
+<br>
 ## ¿Por qué importa cómo nombramos nuestras variables?
 
 Un programa puede funcionar correctamente y, aun así, resultar difícil de entender. Elegir nombres apropiados permite comunicar qué representa cada dato, qué hace una función o qué tipo de elemento estamos utilizando, incluso antes de leer su implementación.
@@ -537,7 +538,7 @@ Es fundamental distinguir entre aquello que el lenguaje exige y aquello que la c
 | Si no se respeta | Puede impedir que el código sea interpretado | El código puede funcionar, pero perder legibilidad o coherencia |
 | Ejemplo | `2samples` no puede ser un nombre de variable | `SampleCount` podría ser una variable válida, aunque se prefiera `sample_count` |
 
-PEP 8 no es un reglamento que deba aplicarse de manera mecánica. El instructor recupera una idea de Ralph Waldo Emerson: la consistencia rígida, sin considerar el contexto, puede resultar contraproducente.
+PEP 8 no es un reglamento que deba aplicarse de manera mecánica. El instructor recupera una idea de Ralph Waldo Emerson: *"la consistencia rígida, sin considerar el contexto, puede resultar contraproducente"*.
 
 Una guía de estilo debe servir a la claridad del código. En la práctica:
 
@@ -698,10 +699,18 @@ z = 0
 n = 220
 
 r = (
-    "Sensor A: " + str(a) + " V\n"
-    + "Sensor B: " + str(A) + " V\n"
-    + "Sensor C: " + str(z) + " V\n"
-    + "Referencia: " + str(n) + " V"
+    "Sensor A: "
+    + str(a)
+    + " V\n"
+    + "Sensor B: "
+    + str(A)
+    + " V\n"
+    + "Sensor C: "
+    + str(z)
+    + " V\n"
+    + "Referencia: "
+    + str(n)
+    + " V"
 )
 
 print(r)
@@ -789,10 +798,18 @@ voltage_sensor_c_v = 0
 REFERENCE_VOLTAGE_V = 220
 
 voltage_report = (
-    "Sensor A: " + str(voltage_sensor_a_v) + " V\n"
-    + "Sensor B: " + str(voltage_sensor_b_v) + " V\n"
-    + "Sensor C: " + str(voltage_sensor_c_v) + " V\n"
-    + "Referencia: " + str(REFERENCE_VOLTAGE_V) + " V"
+    "Sensor A: "
+    + str(voltage_sensor_a_v)
+    + " V\n"
+    + "Sensor B: "
+    + str(voltage_sensor_b_v)
+    + " V\n"
+    + "Sensor C: "
+    + str(voltage_sensor_c_v)
+    + " V\n"
+    + "Referencia: "
+    + str(REFERENCE_VOLTAGE_V)
+    + " V"
 )
 
 print(voltage_report)
