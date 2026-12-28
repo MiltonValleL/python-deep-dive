@@ -2,49 +2,56 @@
 
 # 01 · Sentencias y cadenas multilínea
 
+*Multi-Line Statements and Strings*
+
 **Parte 1 · Sección 02 · Clase 7**  
-Cuaderno en español pendiente de publicación · [Consultar el original de Fred Baptiste](https://github.com/fbaptiste/python-deepdive/blob/6227c772705314a0c7db975a620f4416fe6d967f/Part%201/Section%2002%20-%20A%20Quick%20Refresher/01%20-%20Multi-Line%20Statements%20and%20Strings.ipynb)
+**Estado:** Lección concluida · Cuaderno disponible en español
 
-## ¿Por qué dos líneas de código pueden producir una sola línea de texto?
+[**Abrir el Jupyter Notebook de la lección →**](./01-multi-line-statements-and-strings.ipynb) · [Cuaderno original de Fred Baptiste](https://github.com/fbaptiste/python-deepdive/blob/6227c772705314a0c7db975a620f4416fe6d967f/Part%201/Section%2002%20-%20A%20Quick%20Refresher/01%20-%20Multi-Line%20Statements%20and%20Strings.ipynb)
 
-Antes de ejecutar este ejemplo propio, predice cuántas líneas mostrará cada llamada a `print`.
+## ¿Por qué varias líneas de código no siempre generan varias líneas de texto?
+
+Escribir código legible y construir cadenas de texto con el formato correcto son habilidades fundamentales en Python. En esta lección aprenderás a distribuir instrucciones en varios renglones sin alterar su significado y a controlar los espacios y saltos de línea de un texto.
+
+## ¿Qué aprenderás?
+
+- Distinguir entre líneas físicas y líneas lógicas de código.
+- Utilizar la continuación implícita con `()`, `[]` y `{}`, y la continuación explícita con una barra invertida (`\`).
+- Construir cadenas multilínea y controlar los saltos de línea (`\n`) y la sangría.
+- Diferenciar los comentarios de las cadenas de documentación (*docstrings*).
+- Comprender la diferencia entre organizar el código y modificar el contenido de una cadena mediante `print()` y `repr()`.
+
+## Del conocimiento a la práctica
+
+El cuaderno reúne la lección en español, una breve ampliación y dos actividades de aprendizaje:
+
+- **Laboratorio de práctica:** predice la salida de una cadena y corrige errores de sintaxis en una lista con comentarios.
+- **Aplicación práctica:** construye un informe de voltajes simulados, conservando todas las lecturas y controlando el formato del texto. Refuerza tu aprendizaje adaptándolo a un informe de corrientes.
+
+Estas habilidades son útiles para preparar mensajes, documentar código y presentar resultados de análisis de datos sin recurrir todavía a herramientas más avanzadas.
+
+**Práctica adicional:** aproximadamente 10–15 minutos.
+
+## Ponte a prueba
+
+¿Qué mostrará cada una de estas llamadas a `print()`?
 
 ```python
 label = (
     "Sensor A: "
     "220 V"
 )
+
 report = "Sensor A:\n220 V"
 
 print(label)
 print(report)
 ```
 
-Comprueba tu predicción con `repr(label)` y `repr(report)`. ¿En cuál de las cadenas aparece `\n`? Prueba a quitar el espacio después de los dos puntos en el primer literal. ¿Python añade un espacio al unir los fragmentos?
+Intenta predecir la salida antes de ejecutar el código. ¿Python añade un salto de línea al separar los literales en distintos renglones?
 
-## Qué incluirá el cuaderno
+[**Estudia la lección, resuelve los ejercicios y comprueba tus respuestas en el notebook.**](./01-multi-line-statements-and-strings.ipynb)
 
-| Componente | Actividad |
-| --- | --- |
-| Traducción completa | Seguir la secuencia y los ejemplos originales sobre sentencias y cadenas que ocupan varias líneas. |
-| Ampliación | Comparar literales adyacentes, saltos explícitos y cadenas con comillas triples mediante `repr()`. |
-| Laboratorio | Predecir una salida, corregir un corchete que quedó dentro de un comentario y construir un texto desde una celda vacía. Las soluciones irán al final. |
-| Aplicación | Generar un informe de voltajes simulados con una línea por lectura. |
-
-Para empezar, basta con reconocer cadenas, listas y llamadas a funciones. Puedes retomar los ejemplos que definen funciones después de la clase 10.
-
-## Reto de aplicación
-
-Convierte `[220, 0, 218]` en el siguiente informe. Conserva el orden y el cero. La cadena debe terminar justo después de la última `V`.
-
-```text
-220 V
-0 V
-218 V
-```
-
-**Comprueba tu solución** con una lista vacía, que debe producir `""`, y con una sola lectura, que debe producir una línea sin salto final. Usa `repr()` para ver el final exacto de la cadena.
-
-**Para repasar**, cambia los voltajes por corrientes en amperios. Reconstruye el informe sin mirar la solución y explica cómo controlaste los saltos de línea.
+---
 
 [Volver a las clases 5–14](../README.md) · [Licencia](../../../LICENSE)
