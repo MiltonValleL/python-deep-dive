@@ -5,6 +5,7 @@
 *Variable Names*
 
 **Parte 1 · Sección 02 · Clase 8**
+
 **Estado:** Lección concluida · Desarrollo teórico y práctica disponibles en español
 
 **Curso:** Python 3: Deep Dive — Part 1 (Functional)
