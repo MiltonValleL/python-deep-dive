@@ -5,6 +5,7 @@
 *Conditionals*
 
 **Parte 1 · Sección 02 · Clase 9**
+
 **Estado:** Lección en estudio · Cuaderno disponible en español
 
 **[Abrir el Jupyter Notebook de la lección →](02-conditionals.ipynb)** · [Cuaderno original de Fred Baptiste](https://github.com/fbaptiste/python-deepdive/blob/6227c772705314a0c7db975a620f4416fe6d967f/Part%201/Section%2002%20-%20A%20Quick%20Refresher/02%20-%20Conditionals.ipynb)
